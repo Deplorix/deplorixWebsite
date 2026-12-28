@@ -26,9 +26,9 @@ const Explore = () => {
     <div className="min-h-screen bg-background">
       <Seo
         title="Explore What We Build – Deplorix Interactive Product Showcase"
-        description="Tap through DeploriX's five divisions on an interactive mobile simulator — see what each team builds, view live case studies, and explore tech stacks."
+        description="Tap through DeploriX's seven divisions on an interactive mobile simulator — see what each team builds, view live case studies, and explore tech stacks."
         canonical={`${BASE_URL}/explore`}
-        keywords="Deplorix Explore, Interactive Product Showcase, Deplorix Tech, Deplorix Digital, Deplorix Projects, Deplorix BPS, Deplorix Training, Mobile App Showcase"
+        keywords="Deplorix Explore, Interactive Product Showcase, DeploriX Learn, DeploriX Paathshala, DeploriX Flow, DeploriX Guild, DeploriX Labs, DeploriX Samvad, DeploriX RiseUp"
         jsonLd={[
           {
             "@context": "https://schema.org",

@@ -115,7 +115,7 @@ const faqs = [
 const Learn = () => {
   const reduceMotion = useReducedMotion();
   const inquire = (track?: string) =>
-    openInquiry("training", {
+    openInquiry("learn", {
       service: track ? `DeploriX Learn — ${track}` : "DeploriX Learn programs",
       message: track
         ? `I'm interested in the ${track} learning pathway. Please share the next cohort, schedule and enrolment details.`
@@ -353,7 +353,7 @@ const Learn = () => {
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
               <Button variant="brand" size="lg" className="h-12 px-7" onClick={() => inquire()}>Talk to a learning advisor <ArrowRight size={16} /></Button>
               <Button asChild size="lg" className="h-12 rounded-full border border-white/15 bg-white/[0.08] px-7 text-white hover:bg-white/[0.14]">
-                <Link to="/work/training">View training division</Link>
+                <Link to="/work/learn">View DeploriX Learn work</Link>
               </Button>
             </div>
           </div>

@@ -23,14 +23,16 @@ import { projectsForDivision } from "@/data/projects";
 
 const finePointerQuery = "(hover: hover) and (pointer: fine)";
 const ease = [0.22, 1, 0.36, 1] as const;
-const deliveryProgress = [86, 78, 92, 81, 88] as const;
+const deliveryProgress = [86, 84, 88, 92, 85, 81, 89] as const;
 
 const nodePositions: CSSProperties[] = [
-  { left: "3%", top: "23%" },
-  { left: "18%", top: "3%" },
-  { right: "2%", top: "13%" },
-  { left: "6%", bottom: "13%" },
-  { right: "1%", bottom: "19%" },
+  { left: "2%", top: "24%" },
+  { left: "15%", top: "4%" },
+  { left: "44%", top: "0%" },
+  { right: "2%", top: "14%" },
+  { left: "5%", bottom: "16%" },
+  { left: "34%", bottom: "4%" },
+  { right: "1%", bottom: "20%" },
 ];
 
 const HeroProductEcosystem = () => {

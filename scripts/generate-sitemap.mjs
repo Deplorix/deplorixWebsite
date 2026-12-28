@@ -35,11 +35,13 @@ const routeConfigs = {
   "/contact": { priority: "0.9", changefreq: "monthly" },
   "/explore": { priority: "0.85", changefreq: "monthly" },
   "/learn": { priority: "0.9", changefreq: "weekly" },
-  "/work/tech": { priority: "0.85", changefreq: "monthly" },
-  "/work/digital": { priority: "0.85", changefreq: "monthly" },
-  "/work/projects": { priority: "0.85", changefreq: "monthly" },
-  "/work/bps": { priority: "0.85", changefreq: "monthly" },
-  "/work/training": { priority: "0.85", changefreq: "monthly" },
+  "/work/learn": { priority: "0.85", changefreq: "monthly" },
+  "/work/paathshala": { priority: "0.85", changefreq: "monthly" },
+  "/work/flow": { priority: "0.85", changefreq: "monthly" },
+  "/work/guild": { priority: "0.85", changefreq: "monthly" },
+  "/work/labs": { priority: "0.85", changefreq: "monthly" },
+  "/work/samvad": { priority: "0.85", changefreq: "monthly" },
+  "/work/riseup": { priority: "0.85", changefreq: "monthly" },
   "/terms": { priority: "0.4", changefreq: "yearly" },
 };
 

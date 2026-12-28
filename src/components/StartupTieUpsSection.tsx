@@ -53,7 +53,7 @@ const partnerSectors = [
 
 const StartupTieUpsSection = () => {
   const handleStartupPartnerInquiry = () => {
-    openInquiry("tech", {
+    openInquiry("guild", {
       service: "Startup Partnership & Tie-Up",
       message:
         "Hi DeploriX team, we represent a startup and would like to explore a product build or talent tie-up.",

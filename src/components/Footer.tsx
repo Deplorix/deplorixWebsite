@@ -7,11 +7,13 @@ const columns = [
   {
     title: "Divisions",
     links: [
-      { label: "Deplorix Tech", href: "/work/tech" },
-      { label: "Deplorix Digital", href: "/work/digital" },
-      { label: "Deplorix Projects", href: "/work/projects" },
-      { label: "Business Process Solutions", href: "/work/bps" },
-      { label: "Deplorix Training", href: "/work/training" },
+      { label: "DeploriX Learn", href: "/work/learn" },
+      { label: "DeploriX Paathshala", href: "/work/paathshala" },
+      { label: "DeploriX Flow", href: "/work/flow" },
+      { label: "DeploriX Guild", href: "/work/guild" },
+      { label: "DeploriX Labs", href: "/work/labs" },
+      { label: "DeploriX Samvad", href: "/work/samvad" },
+      { label: "DeploriX RiseUp", href: "/work/riseup" },
     ],
   },
   {

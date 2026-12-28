@@ -33,7 +33,7 @@ const outcomes = [
 
 const FYPSection = () => {
   const startPlan = (plan: string) => {
-    openInquiry("projects", {
+    openInquiry("learn", {
       service: `${plan} final-year project support`,
       message: `I'm interested in the ${plan} support level for my final-year project. Please help me understand the right scope and next steps.`,
     });

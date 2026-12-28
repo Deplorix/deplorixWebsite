@@ -16,27 +16,252 @@ export type DivisionExtras = {
 };
 
 export const divisionExtras: Record<string, DivisionExtras> = {
-  tech: {
+  learn: {
     metrics: [
-      { value: "40+", label: "Products shipped" },
-      { value: "6 wks", label: "Avg. MVP timeline" },
+      { value: "200+", label: "Learners mentored" },
+      { value: "8", label: "Career-focused tracks" },
+      { value: "10+", label: "Startup hiring tie-ups" },
+    ],
+    testimonial: {
+      quote:
+        "Working on a real project after the first month of training gave me actual talking points—I walked into interviews confident in what I built.",
+      author: "Divya P.",
+      role: "Cohort Graduate & Junior Engineer",
+    },
+    seo: {
+      title: "EdTech, Training & Internship Outcomes | DeploriX Learn",
+      description:
+        "Industry-ready cohorts, final-year project mentorship, and corporate training by DeploriX Learn — hands-on builds, assessments, and startup placement pathways.",
+      keywords:
+        "DeploriX Learn, EdTech Bangalore, Software Internship Training, Full Stack Cohort, Data Analytics Course, AI ML Internship, Corporate Tech Training",
+    },
+    intro:
+      "Selected DeploriX Learn programs — practical EdTech cohorts, final-year project mentorship and corporate upskilling built around real engineering workflows.",
+    caseStudies: [
+      {
+        slug: "educonnect-platform",
+        title: "EduConnect Platform",
+        type: "EdTech SaaS",
+        challenge:
+          "Training cohorts needed a unified space for live sessions, assignments, mentor feedback and progress tracking.",
+        approach: [
+          "Designed structured cohort modules with weekly milestones",
+          "Built live class, assignment submission and attendance tracking",
+          "Added mentor review scorecards and project readiness indicators",
+        ],
+        outcome: [
+          "Clear visibility into learner progress across every batch",
+          "Consistent project reviews before cohort completion",
+          "Direct conversion and referral readiness for top performers",
+        ],
+      },
+      {
+        slug: "three-month-internship-cohort",
+        title: "3-Month Industry Cohort",
+        type: "Training & Internship",
+        challenge:
+          "Fresh graduates knew classroom syntax but lacked experience with Git workflows, real project briefs and code reviews.",
+        approach: [
+          "1 month of structured mentor-led training across 8 engineering tracks",
+          "2 months of industrial real-time project delivery in squads",
+          "Performance-based stipend and mock interview preparation",
+        ],
+        outcome: [
+          "Learners leave with deployed projects and GitHub proof",
+          "Stronger demo and technical communication skills",
+          "Pathway to full-time roles and 10+ partner startups",
+        ],
+      },
+      {
+        slug: "corporate-ramp-up",
+        title: "Corporate Ramp-Up",
+        type: "Corporate Training",
+        challenge:
+          "A growing team needed structured onboarding for new hires without pulling senior engineers off delivery.",
+        approach: [
+          "Custom curriculum mapped to the company's live stack",
+          "Trainer-led sessions with practical assessments",
+          "Weekly readiness reporting for team leads",
+        ],
+        outcome: [
+          "Faster onboarding with minimal senior engineering overhead",
+          "Standardised baseline quality across new hires",
+          "Reusable training modules for subsequent hiring batches",
+        ],
+      },
+    ],
+  },
+  paathshala: {
+    metrics: [
+      { value: "100%", label: "Paperless fee & attendance" },
+      { value: "1", label: "Unified campus platform" },
+      { value: "<1 wk", label: "Campus onboarding" },
+    ],
+    testimonial: {
+      quote:
+        "Fee reconciliation and parent circulars used to take our admin staff days. With Paathshala, everything goes out in minutes.",
+      author: "Meenakshi R.",
+      role: "School Principal, Bengaluru",
+    },
+    seo: {
+      title: "School ERP Case Studies | DeploriX Paathshala",
+      description:
+        "Modern School ERP by DeploriX Paathshala — automated admissions, fee management, attendance alerts, exam report cards and parent communication.",
+      keywords:
+        "DeploriX Paathshala, School ERP India, School Management Software Bangalore, Fee Management System, Attendance & Report Card ERP",
+    },
+    intro:
+      "Selected DeploriX Paathshala deployments — helping schools replace scattered registers and spreadsheets with one connected School ERP.",
+    caseStudies: [
+      {
+        slug: "campus-fee-ledger-suite",
+        title: "Campus Fee & Ledger Suite",
+        type: "School ERP",
+        challenge:
+          "Manual fee registers caused receipt mismatches, delayed parent reminders and tedious end-of-month reconciliation.",
+        approach: [
+          "Configured term-wise fee rules, transport slabs and scholarships",
+          "Enabled online payment links with automated PDF receipts",
+          "Scheduled automated due reminders for parents",
+        ],
+        outcome: [
+          "Zero manual receipt calculation errors",
+          "On-time fee collection improved across terms",
+          "Daily reconciliation reports ready in one click",
+        ],
+      },
+      {
+        slug: "exam-report-card-engine",
+        title: "Exam & Report Card Engine",
+        type: "Academics",
+        challenge:
+          "Teachers spent entire weekends compiling marks sheets and formatting report cards by hand.",
+        approach: [
+          "Built fast web marks entry with validation rules",
+          "Configured board-compliant grading and remarks templates",
+          "Generated bulk printable and digital report cards",
+        ],
+        outcome: [
+          "Result publishing time reduced from days to hours",
+          "Consistent formatting across every grade and section",
+          "Parents can view exam summaries immediately",
+        ],
+      },
+      {
+        slug: "parent-connect-portal",
+        title: "Parent Connect Portal",
+        type: "Communication",
+        challenge:
+          "Important school circulars and daily absence notices were getting lost in noisy group chats.",
+        approach: [
+          "Launched instant attendance alerts to verified parent contacts",
+          "Centralised homework, timetable and holiday notices",
+          "Added structured digital leave requests and PTM scheduling",
+        ],
+        outcome: [
+          "Instant parent visibility on student attendance",
+          "Fewer front-office phone enquiries",
+          "Clear audit trail of school-to-parent communication",
+        ],
+      },
+    ],
+  },
+  flow: {
+    metrics: [
+      { value: "5 min", label: "Monthly payroll run" },
+      { value: "0", label: "Spreadsheet errors" },
+      { value: "100%", label: "Compliance-ready logs" },
+    ],
+    testimonial: {
+      quote:
+        "Attendance, leave approvals and monthly payslips finally live in one place. Payroll day stopped being stressful.",
+      author: "Karthik N.",
+      role: "People Operations Lead, SaaS Startup",
+    },
+    seo: {
+      title: "HRMS & Payroll Case Studies | DeploriX Flow",
+      description:
+        "Automated HRMS and payroll software by DeploriX Flow — attendance tracking, leave approvals, statutory compliance and instant payslips.",
+      keywords:
+        "DeploriX Flow, HRMS Software India, Payroll Management System Bangalore, Attendance & Leave Tracking, Automated Payslips",
+    },
+    intro:
+      "Selected DeploriX Flow implementations — streamlining employee onboarding, attendance, leave approvals and compliant payroll runs.",
+    caseStudies: [
+      {
+        slug: "worksphere-hrms",
+        title: "WorkSphere HRMS",
+        type: "HRMS & Payroll",
+        challenge:
+          "A growing 60-person company tracked attendance in one sheet, leave requests on chat and salaries in another workbook.",
+        approach: [
+          "Unified employee directory, leave policies and shift rosters",
+          "Connected approved attendance & LOP directly to salary calculation",
+          "Automated monthly payslip generation and payout sheets",
+        ],
+        outcome: [
+          "Payroll processing cut from 3 days to under 15 minutes",
+          "Employees download payslips and apply for leave self-service",
+          "Complete audit trail for finance and compliance reviews",
+        ],
+      },
+      {
+        slug: "multi-shift-attendance-sync",
+        title: "Multi-Shift Attendance Sync",
+        type: "Workforce Ops",
+        challenge:
+          "Hybrid and shift-based teams had inconsistent punch logs that delayed month-end payroll lock.",
+        approach: [
+          "Supported web check-in and shift-wise grace rules",
+          "Added manager exception approvals for missed punches",
+          "Automated pre-payroll attendance lock summaries",
+        ],
+        outcome: [
+          "Clean daily attendance visibility across shifts",
+          "Zero last-minute payroll corrections",
+          "Clear overtime and comp-off tracking",
+        ],
+      },
+      {
+        slug: "self-service-employee-hub",
+        title: "Self-Service Employee Hub",
+        type: "Employee Portal",
+        challenge:
+          "HR spent hours every week answering routine requests for payslips, leave balances and tax letters.",
+        approach: [
+          "Built self-service access to payslips, letters and tax forms",
+          "Added real-time leave balance and team calendar views",
+          "Streamlined digital onboarding checklists for new joiners",
+        ],
+        outcome: [
+          "Routine HR ticket volume dropped sharply",
+          "Faster day-one onboarding for remote and hybrid staff",
+          "Higher employee satisfaction with transparent records",
+        ],
+      },
+    ],
+  },
+  guild: {
+    metrics: [
+      { value: "40+", label: "Products & sites shipped" },
+      { value: "3x", label: "Avg. digital reach growth" },
       { value: "98%", label: "On-time delivery" },
     ],
     testimonial: {
       quote:
-        "They scoped our dashboard in a week and shipped it in six. It felt like having an in-house product team without the hiring.",
+        "They shipped our dashboard in six weeks and aligned our digital presence right alongside it—like having an in-house tech and growth team.",
       author: "Rahul M.",
       role: "Founder, FinTech Startup (Bangalore)",
     },
     seo: {
-      title: "Web & App Development Case Studies | Deplorix Tech Bangalore",
+      title: "Software & Digital Services Case Studies | DeploriX Guild",
       description:
-        "Real Deplorix Tech work: dashboards, mobile apps and e-commerce platforms built for startups and businesses in Bangalore. See the scope, approach and outcomes.",
+        "Websites, web & mobile apps, brand identity and performance marketing delivered by DeploriX Guild, Bangalore.",
       keywords:
-        "Deplorix Tech, Web Development Bangalore, Mobile App Development, Custom Software Engineering, FinFlow Dashboard, HealthTrack Mobile, ShopEase Commerce, React Native Apps, SaaS MVP",
+        "DeploriX Guild, Software Development Bangalore, Web Development, Mobile App Development, Digital Marketing Agency, Founder Personal Branding",
     },
     intro:
-      "Selected Deplorix Tech builds — web applications, mobile apps and commerce platforms delivered end to end, from scoping through post-launch support.",
+      "Selected DeploriX Guild engagements — custom web & mobile builds, e-commerce suites and digital growth systems delivered end to end.",
     caseStudies: [
       {
         slug: "finflow-dashboard",
@@ -60,14 +285,14 @@ export const divisionExtras: Record<string, DivisionExtras> = {
         title: "HealthTrack Mobile",
         type: "Mobile App",
         challenge:
-          "A health brand needed one cross-platform app to sync wearable data and present it in a way users actually understood.",
+          "A health brand needed one cross-platform app to sync wearable data and present it clearly to users.",
         approach: [
-          "Cross-platform build shipped to both stores from one codebase",
+          "Cross-platform build shipped to iOS and Android from one codebase",
           "Wearable and device API integrations with offline-first sync",
-          "Clear visual language for heart rate, BP and activity data",
+          "Clear visual language for vitals and activity data",
         ],
         outcome: [
-          "One codebase serving iOS and Android",
+          "One codebase serving both app stores",
           "Reliable background sync with wearables",
           "Store-ready release with post-launch support",
         ],
@@ -75,318 +300,243 @@ export const divisionExtras: Record<string, DivisionExtras> = {
       {
         slug: "shopease-commerce",
         title: "ShopEase Commerce",
-        type: "E-Commerce",
+        type: "E-Commerce & Growth",
         challenge:
-          "A growing D2C brand outgrew its template storefront and needed real operations tooling behind it.",
+          "A growing D2C brand outgrew its template storefront and needed custom operations tooling plus paid funnel traction.",
         approach: [
-          "Custom storefront focused on conversion and speed",
-          "Payments, shipping and inventory integrations",
-          "Admin suite for orders, catalogue and reporting",
+          "Custom storefront focused on speed and conversion",
+          "Payments, shipping and inventory admin suite",
+          "Structured Meta & Google creative testing campaigns",
         ],
         outcome: [
           "Faster page loads and a cleaner checkout flow",
-          "Operations handled in-house without external tools",
-          "Scalable catalogue structure for new product lines",
+          "Operations managed in-house without external tools",
+          "Consistent lead and order growth from paid channels",
         ],
       },
     ],
   },
-  digital: {
+  labs: {
     metrics: [
-      { value: "90 days", label: "Brand sprint cycle" },
-      { value: "3x", label: "Avg. reach growth" },
-      { value: "12+", label: "Brands managed" },
+      { value: "6 wks", label: "Avg. 0-to-1 MVP timeline" },
+      { value: "4", label: "Flagship products in pipeline" },
+      { value: "AI + IoT", label: "Full-stack R&D capability" },
     ],
     testimonial: {
       quote:
-        "My LinkedIn went from silent to inbound leads every week. The content actually sounds like me.",
-      author: "Sneha K.",
-      role: "Founder, SaaS Product",
+        "DeploriX Labs took our rough concept, cut the scope down to what mattered for launch, and got a real V1 into customers' hands in six weeks.",
+      author: "Arjun V.",
+      role: "Co-Founder, Logistics Venture",
     },
     seo: {
-      title: "Digital Marketing & Founder Branding Work | Deplorix Digital",
+      title: "Product Development & MVP Studio | DeploriX Labs",
       description:
-        "Social media management, founder personal branding and performance marketing campaigns by Deplorix Digital, Bangalore. See the strategy, execution and results.",
+        "0-to-1 MVP engineering, AI workflows, IoT systems and flagship SaaS product development by DeploriX Labs.",
       keywords:
-        "Deplorix Digital, Founder Personal Branding, Digital Marketing Agency Bangalore, Social Media Management, D2C Marketing, Performance Ads, Brand Identity Design",
+        "DeploriX Labs, Product Development Bangalore, MVP Development Startup, AI Systems, IoT Prototyping, SaaS Engineering",
     },
     intro:
-      "Selected Deplorix Digital work — founder branding, performance campaigns and identity systems built to run consistently, month after month.",
+      "Selected DeploriX Labs product builds — rapid V1 MVPs, AI workflows, IoT systems and our flagship vertical SaaS suite.",
     caseStudies: [
       {
-        slug: "founder-brand-sprint",
-        title: "Founder Brand Sprint",
-        type: "Personal Branding",
+        slug: "collevento",
+        title: "Collevento",
+        type: "Product Build",
         challenge:
-          "A SaaS founder had deep expertise but no public presence and no time to write consistently.",
+          "Colleges managed fest registrations, ticketing, passes and post-event attendance across disconnected forms and spreadsheets.",
         approach: [
-          "Positioning workshop and content pillars",
-          "Ghostwritten LinkedIn posts on a fixed weekly cadence",
-          "Profile, banner and bio rewritten for clarity",
+          "Designed unified event creation, QR ticketing and gate check-in",
+          "Built organiser dashboards with live registration analytics",
+          "Streamlined participant notifications and certificate dispatch",
         ],
         outcome: [
-          "Consistent weekly publishing for 90 days",
-          "Steady growth in profile views and inbound conversations",
-          "A repeatable content system the founder now runs",
+          "Minutes-to-launch event setup for student committees",
+          "Instant QR entry verification at venues",
+          "Real-time attendance and revenue visibility",
         ],
       },
       {
-        slug: "d2c-launch-campaign",
-        title: "D2C Launch Campaign",
-        type: "Performance Marketing",
+        slug: "truckbook",
+        title: "TruckBook",
+        type: "Logistics MVP",
         challenge:
-          "A new D2C line needed paid traction without burning the launch budget on untested creative.",
+          "Shippers and fleet owners coordinated freight bookings over endless phone calls with zero shipment visibility.",
         approach: [
-          "Funnel and landing page built before spend started",
-          "Structured creative testing across Meta and Google",
-          "Weekly cost-per-lead reviews and audience iteration",
+          "Built an on-demand booking workflow matching loads and trucks",
+          "Added real-time GPS trip tracking and status milestones",
+          "Created digital POD and trip settlement summaries",
         ],
         outcome: [
-          "Winning creative identified inside the first cycle",
-          "Cost per lead reduced across the campaign",
-          "Clear reporting the founder could act on",
+          "Faster load-to-truck matching without manual brokerage",
+          "Live visibility for shippers from dispatch to delivery",
+          "Ready foundation for scale across regional corridors",
         ],
       },
       {
-        slug: "brand-identity-refresh",
-        title: "Brand Identity Refresh",
-        type: "Design",
+        slug: "localbank",
+        title: "LocalBank",
+        type: "FinTech Suite",
         challenge:
-          "An established business looked dated and inconsistent across every channel it appeared on.",
+          "Community credit societies needed modern digital tooling for accounts, deposits and loan tracking.",
         approach: [
-          "New logo, colour system and typography scale",
-          "Usage guidelines for internal and agency teams",
-          "Social and pitch-deck template kit",
+          "Architected role-based customer, ledger and loan modules",
+          "Implemented maker-checker approvals and audit logs",
+          "Built intuitive daily collection and repayment views",
         ],
         outcome: [
-          "One consistent identity across all channels",
-          "Faster content production using templates",
-          "A visual system built to scale with the brand",
+          "Accurate, audit-ready transaction records",
+          "Faster customer onboarding and loan servicing",
+          "Secure interface usable with minimal training",
         ],
       },
     ],
   },
-  projects: {
+  samvad: {
     metrics: [
-      { value: "150+", label: "Student projects delivered" },
-      { value: "100%", label: "Documentation included" },
-      { value: "1:1", label: "Mentorship on every build" },
-    ],
-    testimonial: {
-      quote:
-        "I could explain every part of my project in the viva because I built it with them, not bought it from them.",
-      author: "Akash R.",
-      role: "Final Year CSE Student",
-    },
-    seo: {
-      title: "Final Year Project Case Studies | Deplorix Projects Bangalore",
-      description:
-        "Real final year projects delivered for CSE, IT, ECE, BCA and MCA students — working code, full documentation, 1:1 mentorship and viva preparation.",
-      keywords:
-        "Deplorix Projects, Final Year Projects Bangalore, BTech Projects CSE, MCA Final Year Projects, IEEE Projects, AI ML Final Year Project, IoT Project, Python Project",
-    },
-    intro:
-      "Selected Deplorix Projects builds — final year projects delivered with working code, college-format documentation and viva preparation.",
-    caseStudies: [
-      {
-        slug: "ai-final-year-project",
-        title: "AI/ML Final Year Project",
-        type: "CSE / IT",
-        challenge:
-          "A student needed an AI project that met IEEE-style requirements but was still explainable in a viva.",
-        approach: [
-          "Domain and dataset chosen around the student's skill level",
-          "Model, backend and dashboard built together in sessions",
-          "Report, diagrams and presentation prepared alongside the build",
-        ],
-        outcome: [
-          "Working demo deployed and review-ready",
-          "Complete report with UML and architecture diagrams",
-          "Student able to defend every module in the viva",
-        ],
-      },
-      {
-        slug: "web-final-year-project",
-        title: "Full-Stack Web Project",
-        type: "BCA / MCA",
-        challenge:
-          "A student had a syllabus requirement but no clear path from idea to a submitted, working system.",
-        approach: [
-          "Requirement mapping against the college rubric",
-          "Guided full-stack build with weekly checkpoints",
-          "Deployment plus demo flow rehearsal",
-        ],
-        outcome: [
-          "Submitted ahead of the deadline",
-          "Documentation formatted to college guidelines",
-          "Mock viva completed before the real review",
-        ],
-      },
-      {
-        slug: "iot-final-year-project",
-        title: "IoT Mini & Major Project",
-        type: "ECE",
-        challenge:
-          "Hardware plus software integration that had to work reliably on demo day, not just in theory.",
-        approach: [
-          "Component selection and circuit planning",
-          "Firmware, dashboard and data pipeline built together",
-          "Repeated dry runs before submission",
-        ],
-        outcome: [
-          "Stable, repeatable live demo",
-          "Full report with block and circuit diagrams",
-          "Backup plan prepared for review day",
-        ],
-      },
-    ],
-  },
-  bps: {
-    metrics: [
-      { value: "24/7", label: "Coverage available" },
+      { value: "24/7", label: "Voice & chat coverage" },
       { value: "<2 wks", label: "Team ramp-up" },
-      { value: "3", label: "Support channels handled" },
+      { value: "3+", label: "Languages supported" },
     ],
     testimonial: {
       quote:
-        "We handed over support and got our engineering hours back. Response times improved in the first month.",
+        "Handing over our voice and WhatsApp desk to Samvad gave our engineering team their week back—and response times improved immediately.",
       author: "Vikram S.",
       role: "Operations Head, D2C Brand",
     },
     seo: {
-      title: "Business Process & Support Case Studies | Deplorix BPS",
+      title: "BPO & Voice Operations Case Studies | DeploriX Samvad",
       description:
-        "Customer support, back-office and process outsourcing work by Deplorix Business Process Solutions — trained teams, clear SLAs and measurable outcomes.",
+        "Managed voice support, outbound sales calling, L1 technical helpdesk and back-office BPO operations by DeploriX Samvad.",
       keywords:
-        "Deplorix BPS, Business Process Solutions Bangalore, Customer Support Outsourcing, Technical Support Desk, Back Office Operations, Process Audit",
+        "DeploriX Samvad, BPO Operations Bangalore, Voice Support Outsourcing, Outbound Sales Calling, Technical L1 Helpdesk, Customer Support Team",
     },
     intro:
-      "Selected Deplorix Business Process Solutions engagements — support desks, back-office operations and process redesign run by trained teams.",
+      "Selected DeploriX Samvad engagements — dedicated voice floors, outbound sales pods and L1 support desks managed end-to-end.",
     caseStudies: [
       {
-        slug: "support-desk-setup",
-        title: "Support Desk Setup",
-        type: "Customer Support",
+        slug: "d2c-voice-whatsapp-desk",
+        title: "D2C Voice & WhatsApp Desk",
+        type: "Voice Support",
         challenge:
-          "A growing brand was answering customer queries out of a shared inbox with no ownership or SLA.",
+          "A fast-growing D2C brand was missing inbound order calls and answering WhatsApp queries hours too late.",
         approach: [
-          "Helpdesk tooling and ticket workflow configured",
-          "Response templates and escalation matrix defined",
-          "Trained agents deployed with quality monitoring",
+          "Deployed trained multilingual voice & chat agents",
+          "Configured ticketing SLAs, return workflows and escalation rules",
+          "Introduced daily QA audits and CSAT tracking",
         ],
         outcome: [
-          "Every query tracked to resolution",
-          "Faster first-response times",
-          "Founders removed from day-to-day support",
+          "First-response times cut to minutes across voice and WhatsApp",
+          "Higher repeat order confidence through proactive delivery updates",
+          "Founders freed from daily support firefighting",
         ],
       },
       {
-        slug: "back-office-operations",
-        title: "Back-Office Operations",
-        type: "Process Outsourcing",
+        slug: "edtech-outbound-sales-pod",
+        title: "EdTech Outbound Sales Pod",
+        type: "Sales Ops",
         challenge:
-          "Repetitive data and order-processing work was eating into a small team's productive hours.",
+          "Paid ad leads went cold because counsellors could not call new sign-ups fast enough.",
         approach: [
-          "Process documented into standard operating procedures",
-          "Dedicated team assigned with daily throughput targets",
-          "Quality checks and weekly reporting",
+          "Set up rapid first-call cadence for incoming leads",
+          "Standardised qualification scripts and CRM dispositioning",
+          "Booked qualified demos straight onto senior closers' calendars",
         ],
         outcome: [
-          "Consistent daily processing without backlog",
-          "Internal team refocused on core work",
-          "Transparent reporting on volume and accuracy",
+          "Consistent same-day contact rate across all campaigns",
+          "Cleaner CRM pipeline and higher demo show-up rates",
+          "Transparent daily call and conversion reporting",
         ],
       },
       {
-        slug: "process-audit",
-        title: "Process Audit & Redesign",
-        type: "Consulting",
+        slug: "saas-l1-support-desk",
+        title: "SaaS L1 Support Desk",
+        type: "Technical Helpdesk",
         challenge:
-          "Manual handoffs between teams were causing delays no one could clearly explain.",
+          "Routine setup and login questions were going directly to senior product engineers.",
         approach: [
-          "End-to-end process mapping across teams",
-          "Bottleneck analysis and automation opportunities",
-          "Redesigned workflow with clear ownership",
+          "Documented troubleshooting runbooks and macro responses",
+          "Trained an L1 voice/ticket desk for first-level resolution",
+          "Defined clean bug-reproduction rules for L2 escalation",
         ],
         outcome: [
-          "Handoffs reduced and ownership made explicit",
-          "Automation applied to the most repetitive steps",
-          "A documented process the team can actually follow",
+          "Majority of routine tickets resolved at L1 without engineering",
+          "Faster bug reports when L2 escalation is needed",
+          "Predictable SLA coverage during peak business hours",
         ],
       },
     ],
   },
-  training: {
+  riseup: {
     metrics: [
-      { value: "200+", label: "Candidates trained" },
-      { value: "4 wks", label: "Core program length" },
-      { value: "Direct", label: "Placement pathway" },
+      { value: "15+", label: "UGC variations per sprint" },
+      { value: "2.4x", label: "Avg. ad creative CTR lift" },
+      { value: "50+", label: "Creator network reach" },
     ],
     testimonial: {
       quote:
-        "The mock scenarios were the difference. I walked into interviews already knowing how the job works.",
-      author: "Divya P.",
-      role: "Support Associate",
+        "RiseUp's creator videos outperformed our studio-shot ads from week one—authentic hooks, fast turnaround, zero micro-management.",
+      author: "Ananya T.",
+      role: "Growth Lead, Consumer Brand",
     },
     seo: {
-      title: "Training & Placement Case Studies | Deplorix Training Bangalore",
+      title: "UGC & Creator Ecosystem Case Studies | DeploriX RiseUp",
       description:
-        "Job-readiness, communication and corporate training programs by Deplorix Training — curriculum, assessment and placement pathway outcomes.",
+        "Creator-led UGC production, influencer campaigns and campus creator activations managed by DeploriX RiseUp.",
       keywords:
-        "Deplorix Training, Corporate Tech Training, Job Readiness Programs Bangalore, Student Training and Placement, Talent Pipeline, Upskilling",
+        "DeploriX RiseUp, UGC Agency India, Creator Ecosystem Bangalore, Influencer Marketing, UGC Video Production, Campus Creator Network",
     },
     intro:
-      "Selected Deplorix Training programs — job-readiness batches, placement pathways and corporate curricula built around real workflows.",
+      "Selected DeploriX RiseUp campaigns — performance UGC production, regional creator collaborations and campus launches built to convert.",
     caseStudies: [
       {
-        slug: "support-readiness-batch",
-        title: "Support Readiness Batch",
-        type: "Training Program",
+        slug: "d2c-ugc-ad-sprint",
+        title: "D2C UGC Ad Sprint",
+        type: "UGC Production",
         challenge:
-          "Fresh graduates had degrees but no exposure to real support processes or customer communication.",
+          "Polished studio ads were fatiguing quickly on Meta, driving up customer acquisition costs.",
         approach: [
-          "Communication and process modules run over four weeks",
-          "Tool training in live-like ticketing environments",
-          "Mock scenarios and practical assessment",
+          "Matched 6 niche creators aligned to the target buyer demographic",
+          "Scripted 3 distinct opening hooks per creator for testing",
+          "Delivered edited vertical ad cuts ready for paid media",
         ],
         outcome: [
-          "Candidates job-ready at the end of the batch",
-          "Measured improvement across mock assessments",
-          "Direct pathway into live support teams",
+          "15+ ad-ready UGC assets shipped inside 2 weeks",
+          "Higher thumb-stop rates and lower CPA across winning hooks",
+          "Repeatable monthly creator pipeline established",
         ],
       },
       {
-        slug: "internal-talent-pipeline",
-        title: "Internal Talent Pipeline",
-        type: "Placement Pathway",
+        slug: "campus-creator-launch",
+        title: "Campus Creator Launch",
+        type: "Creator Network",
         challenge:
-          "Hiring trained support staff at short notice was slow and unpredictable.",
+          "A student-focused app needed organic trust across engineering campuses without heavy paid spend.",
         approach: [
-          "Continuous training batches feeding a ready bench",
-          "Role-specific assessment before deployment",
-          "Deployment into live Deplorix BPS teams",
+          "Activated micro-creators and campus ambassadors across colleges",
+          "Coordinated demo reels, app walkthroughs and referral codes",
+          "Tracked engagement and sign-ups per creator cohort",
         ],
         outcome: [
-          "Shorter time-to-deploy for new roles",
-          "Consistent baseline quality across hires",
-          "A career pathway for trained candidates",
+          "Strong word-of-mouth traction across target campuses",
+          "Authentic regional-language video proof on Instagram & YouTube",
+          "Cost-effective early user acquisition",
         ],
       },
       {
-        slug: "corporate-ramp-up",
-        title: "Corporate Ramp-Up",
-        type: "Corporate Training",
+        slug: "founder-creator-collabs",
+        title: "Founder & Creator Collabs",
+        type: "Brand Storytelling",
         challenge:
-          "A growing support team needed onboarding that did not depend on senior staff time.",
+          "A SaaS product struggled to explain real-world value in short-form social feeds.",
         approach: [
-          "Custom curriculum built around the client's process",
-          "Trainer-led sessions with progress reporting",
-          "Refresher modules for existing staff",
+          "Paired tech creators with practical workflow use-case stories",
+          "Produced repeatable short-form tutorials and customer stories",
+          "Repurposed clips across Reels, Shorts and LinkedIn",
         ],
         outcome: [
-          "Faster onboarding without pulling seniors off the floor",
-          "Standardised quality across the team",
-          "A reusable curriculum for future hires",
+          "Steady weekly short-form reach and inbound product demos",
+          "Clearer positioning among early-adopter audiences",
+          "Unified creator library for ongoing brand use",
         ],
       },
     ],

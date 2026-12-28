@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { prepareInquiry, publicInquiryError } from "../../server/inquiry.js";
 
 const validInquiry = {
-  division: "tech",
+  division: "guild",
   name: "  Test   User  ",
   email: "TEST@example.com ",
   phone: "+91 99458 31090",
@@ -12,7 +12,7 @@ const validInquiry = {
 describe("prepareInquiry", () => {
   it("normalizes a valid inquiry", () => {
     expect(prepareInquiry(validInquiry)).toEqual({
-      division: "tech",
+      division: "guild",
       name: "Test User",
       email: "test@example.com",
       phone: "+91 99458 31090",
@@ -21,7 +21,7 @@ describe("prepareInquiry", () => {
   });
 
   it("falls back to a known division and rejects invalid fields", () => {
-    expect(prepareInquiry({ ...validInquiry, division: "unknown" }).division).toBe("tech");
+    expect(prepareInquiry({ ...validInquiry, division: "unknown" }).division).toBe("guild");
 
     try {
       prepareInquiry({ ...validInquiry, email: "invalid" });

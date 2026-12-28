@@ -12,8 +12,17 @@ import { trackEvent } from "@/lib/analytics";
 
 const BASE_URL = "https://deplorixtechnologies.site";
 
+const LEGACY_DIVISION_REDIRECTS: Record<string, string> = {
+  tech: "guild",
+  digital: "guild",
+  projects: "learn",
+  bps: "samvad",
+  training: "learn",
+};
+
 const DivisionWork = () => {
   const { divisionId = "" } = useParams();
+  const redirectTarget = LEGACY_DIVISION_REDIRECTS[divisionId];
   const division = getDivision(divisionId);
   const extras = divisionExtras[divisionId];
 
@@ -82,6 +91,7 @@ const DivisionWork = () => {
     if (division) trackEvent("case_study_view", { division: division.id });
   }, [division]);
 
+  if (redirectTarget) return <Navigate to={`/work/${redirectTarget}`} replace />;
   if (!division || !extras) return <Navigate to="/404" replace />;
 
   return (

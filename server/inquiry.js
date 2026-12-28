@@ -1,4 +1,17 @@
-const ALLOWED_DIVISIONS = new Set(["tech", "digital", "projects", "bps", "training"]);
+const ALLOWED_DIVISIONS = new Set([
+  "learn",
+  "paathshala",
+  "flow",
+  "guild",
+  "labs",
+  "samvad",
+  "riseup",
+  "tech",
+  "digital",
+  "projects",
+  "bps",
+  "training",
+]);
 
 function createHttpError(message, statusCode = 400, code = "VALIDATION_ERROR") {
   const error = new Error(message);
@@ -31,7 +44,7 @@ export function prepareInquiry(payload) {
   const email = requiredText(payload.email, "Email address", 3, 254).toLowerCase();
   const phone = requiredText(payload.phone, "Phone number", 6, 25).replace(/\s+/g, " ");
   const message = requiredText(payload.message, "Message", 2, 1000);
-  const division = ALLOWED_DIVISIONS.has(payload.division) ? payload.division : "tech";
+  const division = ALLOWED_DIVISIONS.has(payload.division) ? payload.division : "guild";
 
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     throw createHttpError("Enter a valid email address");

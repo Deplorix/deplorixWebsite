@@ -109,7 +109,7 @@ const HeroSection = () => {
           className="mt-10 grid grid-cols-2 overflow-hidden rounded-3xl border border-border/70 bg-card/65 shadow-[var(--shadow-soft)] backdrop-blur sm:mt-16 md:mt-20 md:grid-cols-4"
         >
           {[
-            ["5", "specialist divisions"],
+            ["7", "specialist divisions"],
             ["40+", "products shipped"],
             ["98%", "on-time delivery"],
             ["End-to-end", "strategy to support"],

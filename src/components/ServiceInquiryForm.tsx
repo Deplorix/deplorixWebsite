@@ -19,16 +19,20 @@ const topicFor = (divisionId: string) => {
 
 const followUpFor = (divisionId: string) => {
   switch (divisionId) {
-    case "tech":
-      return "We'll reply with a scoping call slot and a rough build estimate.";
-    case "digital":
-      return "We'll reply with a strategy call slot and a sample content plan.";
-    case "projects":
-      return "We'll reply with project options matched to your syllabus and timeline.";
-    case "bps":
-      return "We'll reply with a process call slot and a staffing outline.";
-    case "training":
-      return "We'll reply with the next batch dates and the curriculum outline.";
+    case "learn":
+      return "We'll reply with the next cohort dates, curriculum outline, or project mentorship plan.";
+    case "paathshala":
+      return "We'll reply with a 20-minute School ERP demo slot and campus onboarding timeline.";
+    case "flow":
+      return "We'll reply with a Flow HRMS & payroll walkthrough slot tailored to your team size.";
+    case "guild":
+      return "We'll reply with a scoping call slot, rough build estimate, or digital growth plan.";
+    case "labs":
+      return "We'll reply with a product scoping slot to map your V1 MVP or AI/IoT prototype.";
+    case "samvad":
+      return "We'll reply with a requirement call slot and a dedicated voice/BPO staffing outline.";
+    case "riseup":
+      return "We'll reply with creator campaign options, UGC sprint formats, and turnaround times.";
     default:
       return "We'll reply within one working day.";
   }

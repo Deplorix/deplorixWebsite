@@ -8,38 +8,47 @@ const corsHeaders = {
 };
 
 const CATALOGUE = `
-tech | Deplorix Tech | Websites, Apps & Software — Built and Shipped
-  - Websites & Landing Pages
-  - Web Applications & Internal Tools
-  - Mobile App Development
-  - Custom Software & Integrations
-  - Maintenance & Feature Development
+learn | DeploriX Learn | EdTech & Industry-Ready Training
+  - Industry-Ready Cohorts
+  - Final-Year Project Mentorship
+  - Job-Readiness & Placement Prep
+  - Corporate Upskilling
 
-digital | Deplorix Digital | Marketing & Personal Branding That Gets Noticed
-  - Social Media Management
-  - Personal Branding for Founders
-  - Performance Marketing
-  - Brand Identity Design
-  - Content Creation
+paathshala | DeploriX Paathshala | School ERP Built for Modern Campuses
+  - Admissions & Student Records
+  - Fees & Accounting Automation
+  - Attendance, Timetables & Exams
+  - Parent & Transport Portals
 
-projects | Deplorix Projects | Practical Project Delivery for Students (final-year and academic projects)
-  - Final-Year Project Development
-  - Documentation & Reports
-  - One-on-One Mentorship
-  - Viva & Review Preparation
+flow | DeploriX Flow | HRMS & Payroll That Runs on Time
+  - Automated Payroll & Payslips
+  - Attendance & Leave Management
+  - Employee Lifecycle & Onboarding
+  - Performance & HR Analytics
 
-bps | Deplorix Business Process Solutions | Dedicated Support Teams, Managed End-to-End
-  - Customer Support
-  - Technical Support
-  - Sales Support
-  - Back-Office & Data Processes
-  - Dedicated Managed Seats
+guild | DeploriX Guild | Software Development & Digital Services
+  - Websites & Web Applications
+  - Mobile App & Custom Software
+  - Brand Identity & Founder Branding
+  - Performance Marketing & SEO
 
-training | Deplorix Training | Building the Workforce Our Other Divisions Run On
-  - Job-Readiness & Communication
-  - Process & Tools Upskilling
-  - Certification Pathways
-  - Corporate Training
+labs | DeploriX Labs | Product Development & Rapid Prototyping
+  - 0-to-1 MVP Engineering
+  - AI Systems & Automation
+  - In-House Product Incubation
+  - Embedded & Smart IoT Systems
+
+samvad | DeploriX Samvad | BPO & Voice Operations, Managed End-to-End
+  - Inbound Voice & Customer Support
+  - Outbound Sales & Lead Qualification
+  - Technical L1 Helpdesk
+  - Back-Office & Data Operations
+
+riseup | DeploriX RiseUp | UGC & Creator Ecosystem for Modern Brands
+  - UGC Ad & Reel Production
+  - Creator Matching & Campaign Ops
+  - Campus & Community Creators
+  - Creator Growth & Enablement
 `;
 
 const SCHEMA = {
@@ -57,7 +66,7 @@ const SCHEMA = {
     "briefText",
   ],
   properties: {
-    divisionId: { type: "string", enum: ["tech", "digital", "projects", "bps", "training"] },
+    divisionId: { type: "string", enum: ["learn", "paathshala", "flow", "guild", "labs", "samvad", "riseup"] },
     divisionReason: { type: "string" },
     recommendedServices: {
       type: "array",
